@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JCart</h1>
+        <div class="cart-icon-wrapper">
+            <img src="https://img.icons8.com/material-outlined/48/000000/shopping-cart.png" alt="Cart" id="cart-icon"/>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="product-list" class="product-container">
+            <!-- Products will be dynamically inserted here by JavaScript -->
+        </div>
+    </main>
+
+    <!-- The Modal/Sidebar for the Shopping Cart -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items-container">
+                <!-- Cart items will be dynamically inserted here -->
+            </div>
+            <div class="cart-summary">
+                <h3>Total: ₹<span id="cart-total">0.00</span></h3>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

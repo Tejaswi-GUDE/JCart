@@ -1,0 +1,39 @@
+# Compiled class files
+*.class
+bin/
+build/
+
+# Eclipse-specific files
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ IDEA-specific files
+.idea/
+*.iml
+*.iws
+out/
+
+# Tomcat/deployment directories
+tmp0/
+wtpwebapps/
+Servers/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven/Gradle build directories (if applicable)
+target/
+.gradle/
+
+# JAR files that should be tracked (comment this line if you want to track libs)
+# *.jar
+
+# Ignore war files (optional)
+*.war
+*.ear
